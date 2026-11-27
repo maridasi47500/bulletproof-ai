@@ -5,5 +5,5 @@ Bulletproof langages
 - - il fait require/
   - print
  - cherche un script debut
-- tu "calcule" quelque chose ou tu es calculatrice/calculateur
+- tu "calcule" quelque chose ou tu es calculatrice/calculateur sur des situations
 - 
